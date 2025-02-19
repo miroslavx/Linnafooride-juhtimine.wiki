@@ -1,107 +1,148 @@
-# **Linnafooride juhtimise süsteem** 🚦
-
+# Home.md
 ```
-████████╗██╗  ██╗ █████╗ ███████╗██╗  ██╗
-╚══██╔══╝██║  ██║██╔══██╗██╔════╝██║  ██║
-   ██║   ███████║███████║███████╗███████║
-   ██║   ██╔══██║██╔══██║╚════██║██╔══██║
-   ██║   ██║  ██║██║  ██║███████║██║  ██║
-   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
-```
+==============================================================================
+║                                                                            ║
+║                    LINNAFOORIDE JUHTIMISE SÜSTEEM v1.0                    ║
+║                         [Traffic Light Control]                            ║
+║                                                                           ║
+║                    .--.      .--.      .--.                              ║
+║                    |RR|      |YY|      |GG|                              ║
+║                    '--'      '--'      '--'                              ║
+║                                                                           ║
+==============================================================================
 
----
+                              NAVIGATSIOON
+-------------------------------------------------------------------------------
+* [[Projekti-Ülevaade]]
+* [[Arhitektuur]]
+* [[API-Dokumentatsioon]]
+* [[Andmebaasi-Struktuur]]
+* [[Riistvara-Integratsioon]]
 
-## **📂 Wiki Sisu**
-
-1. [📝 Projekti ülevaade](./Projekti_ylevaade)
-2. [📐 Arhitektuur](./Arhitektuur)
-3. [⚠️ Riskianalüüs](./Riskianalyys)
-4. [💾 Andmebaasi struktuur](./Andmebaas)
-5. [🔗 API dokumentatsioon](./API)
-6. [🛠 Kasutamine ja seadistamine](./Kasutamine)
-
----
-
-## **📝 [Projekti ülevaade](./Projekti_ylevaade)**
-```
-██████╗ ██████╗  ██████╗ ██╗  ██╗███████╗██╗   ██╗ █████╗ 
-██╔══██╗██╔══██╗██╔═══██╗██║  ██║██╔════╝██║   ██║██╔══██╗
-██████╔╝██████╔╝██║   ██║███████║███████╗██║   ██║███████║
-██╔═══╝ ██╔═══╝ ██║   ██║██╔══██║╚════██║██║   ██║██╔══██║
-██║     ██║     ╚██████╔╝██║  ██║███████║╚██████╔╝██║  ██║
-╚═╝     ╚═╝      ╚═════╝ ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝
+==============================================================================
 ```
 
-### **🎯 Eesmärk**
-Selle projekti eesmärk on arendada tarkvara, mis optimeerib linnafooride tööd, kasutades reaalajas andmeid ja AI-põhiseid algoritme.
-
-### **🔍 Probleemi kirjeldus**
-Linnaliiklus on keeruline süsteem, kus valed signaalimustrid võivad põhjustada suuri ummikuid. Meie lahendus kohandub dünaamiliselt liiklusvoogudega, parandades sujuvust ja vähendades viivitusi.
-
-➡️ [Tagasi Wiki pealehele](./)
-
----
-
-## **📐 [Arhitektuur](./Arhitektuur)**
-
+# Projekti-Ülevaade.md
 ```
- █████╗ ██████╗ ██╗  ██╗██╗  ██╗ █████╗ ████████╗██╗ ██████╗ ██╗   ██╗
-██╔══██╗██╔══██╗██║  ██║██║  ██║██╔══██╗╚══██╔══╝██║██╔════╝ ██║   ██║
-███████║██████╔╝███████║███████║███████║   ██║   ██║██║  ███╗██║   ██║
-██╔══██║██╔═══╝ ██╔══██║██╔══██║██╔══██║   ██║   ██║██║   ██║██║   ██║
-██║  ██║██║     ██║  ██║██║  ██║██║  ██║   ██║   ██║╚██████╔╝╚██████╔╝
-╚═╝  ╚═╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝ ╚═════╝  ╚═════╝ 
-```
+==============================================================================
+                           PROJEKTI ÜLEVAADE
+==============================================================================
+                                   
+                               ╔═══════╗
+                               ║EESMÄRK║
+                               ╚═══════╝
 
-### **🖥 Frontend:** React / Vue.js + WebSocket
-### **🛠 Backend:** Flask (Python) / Node.js + Express
-### **💾 Andmebaas:** PostgreSQL + Redis
-### **📡 Reaalajas andmed:** MQTT / WebSocket ühendus sensoritega
+Optimeerida linnaliiklust intelligentse foorisüsteemi abil, kasutades 
+reaalaja andmeid ja masinõpet.
 
-➡️ [Tagasi Wiki pealehele](./)
+                              ╔══════════╗
+                              ║PROBLEEM ║
+                              ╚══════════╝
 
----
+* Ebaefektiivne liikluskorraldus
+* Pikad ooteajad ristmikel
+* Puudulik reaalaja monitooring
 
-## **⚠️ [Riskianalüüs](./Riskianalyys)**
+                              ╔══════════╗
+                              ║LAHENDUS ║
+                              ╚══════════╝
 
-| Risk | Tagajärg | Tõenäosus | Mõju | Lahendus |
-|------|---------|-----------|------|---------|
-| Vale API seadistus | Süsteem ei saa liiklusandmeid | Keskmine | Kõrge | API täiendav testimine |
-| Anduri rike | Süsteem ei suuda liiklusele reageerida | Madal | Kõrge | Varuandurite kasutamine |
-| Algoritmide vead | Vale signaalide vahetamine | Kõrge | Kõrge | Algoritmide koormustestimine |
+[1] Intelligentne fooride juhtimine
+[2] Reaalaja andmete kogumine
+[3] Masinõppe algoritmide kasutamine
+[4] Dünaamiline kohandumine
 
-➡️ [Tagasi Wiki pealehele](./)
-
----
-
-## **💾 [Andmebaasi struktuur](./Andmebaas)**
-
-### **📊 Põhitabelid**
-- `traffic_lights` – Valgusfooride info
-- `sensors` – Liiklusandurite andmed
-- `logs` – Süsteemi tegevuste logid
-
-➡️ [Tagasi Wiki pealehele](./)
-
----
-
-## **🔗 [API dokumentatsioon](./API)**
-
-📡 **Endpointid:**
-- `GET /api/lights` – Tagastab kõik valgusfoorid
-- `POST /api/lights/:id` – Muudab foori olekut
-
-➡️ [Tagasi Wiki pealehele](./)
-
----
-
-## **🛠 [Kasutamine ja seadistamine](./Kasutamine)**
-
-### **📦 Paigaldamine**
-```
-git clone https://github.com/user/repo.git
-cd repo
-npm install / pip install -r requirements.txt
+==============================================================================
 ```
 
-➡️ [Tagasi Wiki pealehele](./)
+# Arhitektuur.md
+```
+==============================================================================
+                              ARHITEKTUUR
+                                   
+                              +-----------+
+                              | Frontend  |
+                              +-----------+
+                                   |
+                              +-----------+
+                              |   API     |
+                              +-----------+
+                                   |
+                         +-------------------+
+                         |      Backend      |
+                         +-------------------+
+==============================================================================
+
+FRONTEND:
+┌──────────────────────────────────────────┐
+│ * React.js                               │
+│ * Material UI                            │
+│ * WebSocket klient                       │
+└──────────────────────────────────────────┘
+
+BACKEND:
+┌──────────────────────────────────────────┐
+│ * Python Flask                           │
+│ * MQTT broker                            │
+│ * PostgreSQL                             │
+└──────────────────────────────────────────┘
+
+==============================================================================
+```
+
+# API-Dokumentatsioon.md
+```
+==============================================================================
+                           API DOKUMENTATSIOON
+==============================================================================
+
+ENDPOINTS:
+┌────────────────────────────────────────────────────────────────┐
+│ GET  /api/v1/traffic-lights                                    │
+│ POST /api/v1/traffic-lights/{id}/state                        │
+│ GET  /api/v1/traffic-data                                     │
+└────────────────────────────────────────────────────────────────┘
+
+==============================================================================
+```
+
+# Andmebaasi-Struktuur.md
+```
+==============================================================================
+                         ANDMEBAASI STRUKTUUR
+==============================================================================
+
+┌────────────────┐     ┌────────────────┐     ┌────────────────┐
+│  traffic_lights│     │    sensors     │     │  traffic_data  │
+├────────────────┤     ├────────────────┤     ├────────────────┤
+│ id             │     │ id             │     │ id             │
+│ location       │     │ type           │     │ timestamp      │
+│ current_state  │     │ location       │     │ sensor_id      │
+│ last_updated   │     │ status         │     │ value          │
+└────────────────┘     └────────────────┘     └────────────────┘
+
+==============================================================================
+```
+
+# Riistvara-Integratsioon.md
+```
+==============================================================================
+                        RIISTVARA INTEGRATSIOON
+==============================================================================
+
+SENSORID:
+     /\    |    /\      ┌────────────────┐
+    /  \   |   /  \     │ * Liiklusandurid│
+   /    \  |  /    \    │ * Kaamerad      │
+  /      \ | /      \   │ * IoT seadmed   │
+ /        \|/        \  └────────────────┘
+
+PROTOKOLLID:
+┌────────────────────────────────────────────────────────────────┐
+│ * MQTT                                                         │
+│ * WebSocket                                                    │
+│ * HTTP/2                                                       │
+└────────────────────────────────────────────────────────────────┘
+
+==============================================================================
+```
