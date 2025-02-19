@@ -1,24 +1,24 @@
-GitHub Wiki Template in 80s Style
+# Linnafooride juhtimissüsteem
+_Projekti dokumentatsioon v1.0_
 
-╔════════════════════════════════════════════════════════════════════════╗
-║                    LINNAFOORIDE JUHTIMISSÜSTEEM                        ║
-║                    Projekti dokumentatsioon v1.0                       ║
-╚════════════════════════════════════════════════════════════════════════╝
+## Navigatsioon
 
-                           ╔═══════════╗
-                           ║  @@@@@@@  ║
-                           ║ @@@@@@@@@ ║
-                           ║ TRAFFIC   ║
-                           ║ CONTROL   ║
-                           ╚═══════════╝
+* [Avaleht](#avaleht)
+* [Projekti ülevaade](#projekti-ülevaade)
+* [Arhitektuur](#arhitektuur)
+* [Tehnilised spetsifikatsioonid](#tehnilised-spetsifikatsioonid)
+* [Arendusprotsess](#arendusprotsess)
 
-====================[ NAVIGATSIOON ]====================
+---
 
-Wiki leheküljed:
-┌─────────────────────────────────────────────────────┐
-│ 1. [Avaleht](Home)                                  │
-│ 2. [Projekti-Ylevaade](Projekti-Ylevaade)          │
-│ 3. [Arhitektuur](Arhitektuur)                      │
-│ 4. [Tehnilised-Spetsifikatsioonid](Tehn-Spec)      │
-│ 5. [Arendusprotsess](Arendusprotsess)              │
-└─────────────────────────────────────────────────────┘
+## Avaleht
+
+### Tere tulemast!
+
+See wiki sisaldab linnafooride juhtimissüsteemi dokumentatsiooni. Siit leiate:
+- Projekti ülevaate
+- Tehnilised spetsifikatsioonid
+- Arhitektuuri kirjelduse
+- Arendusprotsessi info
+
+---
