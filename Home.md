@@ -1,4 +1,4 @@
-```
+
 ╔════════════════════════════════════════════════════════════════════════╗
 ║                    LINNAFOORIDE JUHTIMISSÜSTEEM                        ║
 ║                    Projekti dokumentatsioon v1.0                       ║
